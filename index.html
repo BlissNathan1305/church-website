@@ -12,6 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <!-- FontAwesome for icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>@media(max-width:760px){body{overflow-wrap:anywhere}.hero h1{font-size:clamp(1.85rem,8.1vw,2.65rem)}.hero-actions,.hero-btns{flex-wrap:wrap}.hero-container,.hero-content,.hero-visual,.hero-container>*{min-width:0;max-width:100%}.hero-container,.portfolio-grid,.contact-wrapper{grid-template-columns:minmax(0,1fr)}.hero .btn{white-space:normal;max-width:100%}}</style>
 </head>
 <body>
 
@@ -213,22 +214,7 @@
           <p>"Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver." — 2 Corinthians 9:7</p>
           <p>Your tithes, seeds, and offerings support local ministries, community reach, and help us propagate the gospel to the ends of the earth.</p>
         </div>
-        <div class="bank-details-card">
-          <div class="card-badge"><i class="fa-solid fa-building-columns"></i> Bank Transfer Details</div>
-          <div class="bank-row">
-            <span class="bank-lbl">Bank Name:</span>
-            <span class="bank-val">Mock Grace Bank</span>
-          </div>
-          <div class="bank-row">
-            <span class="bank-lbl">Account Name:</span>
-            <span class="bank-val">Reconciliation Gospel Church</span>
-          </div>
-          <div class="bank-row">
-            <span class="bank-lbl">Account Number:</span>
-            <span class="bank-val">0123456789 (Placeholder)</span>
-          </div>
-          <p class="bank-note">Please include your name and the category (Tithe, Offering, or Project Seed) in the payment reference details.</p>
-        </div>
+        <div class="bank-details-card"><h3>Giving information</h3><p>This is a demonstration. No donations are accepted here.</p></div>
       </div>
     </div>
   </section>
@@ -252,11 +238,11 @@
             </div>
             <div class="c-item">
               <i class="fa-solid fa-phone"></i>
-              <span>+234 (0) 123 456 7890 (Placeholder)</span>
+              <span>Contact demonstration</span>
             </div>
           </div>
         </div>
-        <form class="contact-form" action="mailto:samuelbnathaniel@gmail.com" method="POST" enctype="text/plain">
+        <form class="contact-form" onsubmit="event.preventDefault();this.querySelector('output').textContent='Preview complete. No request was sent.'"><p>Demo only. Use fictional details and leave out private information.</p><output aria-live="polite"></output>
           <div class="form-group">
             <label for="name">Your Name</label>
             <input type="text" id="name" name="name" required placeholder="Enter your full name">
@@ -278,7 +264,7 @@
             <label for="message">Prayer Point / Message</label>
             <textarea id="message" name="message" rows="5" required placeholder="Write your message here..."></textarea>
           </div>
-          <button type="submit" class="btn btn-primary w-full">Submit Request <i class="fa-solid fa-paper-plane"></i></button>
+          <button type="submit" class="btn btn-primary w-full">Preview request <i class="fa-solid fa-paper-plane"></i></button>
         </form>
       </div>
     </div>
